@@ -1,0 +1,46 @@
+# SWEETSTEVIAM — full agent context
+
+> Wholesale B2B supplier of stevia extracts, stevia tablets/liquids, polyol sweeteners, and food fibers for manufacturers in Poland and the EU. English + Polish websites.
+
+## Company
+- Brand: SWEETSTEVIAM
+- Legal name on site: Mümtaz Aras Consulting and Marketing
+- Address: UL. Stanisławice 514/1, 32-015 Stanisławice, Poland
+- Email: office@sweetsteviam.com
+- Phone: +48 683 212 3207
+- Sites: https://sweetsteviam.com | https://sweetsteviam.com/pl/
+- Markets: Poland, EU, worldwide wholesale delivery
+
+## Products
+### Stevia Extracts (E960)
+https://sweetsteviam.com/products/stevia-rebaudiana-bertoni
+Grades: Reb A 60/80/97, Reb D 95, Reb M 95, bioconversion (Reb M). High-purity, non-GMO, vegan, zero-calorie, EU E960. Bulk supply PL/EU.
+
+### Stevia Tabs & Liquids
+https://sweetsteviam.com/products/stevia-tabs
+Stevia L97 tablets (Reb-A 97), 15 kg bulk, made in Germany, sugar-free, vegan. Tablet 6 mg ≈ 1 tsp sugar. Published bulk price on page: EUR 675 / 15 kg (EUR 45/kg), MOQ 15 kg. EXW Germany. Also high-purity liquid stevia.
+
+### Other Sweeteners
+https://sweetsteviam.com/products/other-sweeteners
+Erythritol E968, Xylitol E967, Maltitol E965, Sorbitol E420, Sucralose E955, Neotame, Monk Fruit.
+Dedicated pages (synced): /products/erythritol | /products/xylitol | /products/sucralose | /products/sorbitol (PL: /pl/produkty/erytrytol, ksylitol, sukraloza, sorbitol).
+
+### Fibers
+https://sweetsteviam.com/products/fibers
+MCC E460(i), powdered cellulose E460(ii), apple fiber, soluble fibers (corn/tapioca). EU food additive/ingredient status as stated on page. Store cool and dry.
+
+## FAQ (short)
+- Wholesale stevia in Europe: yes, SWEETSTEVIAM (Poland), EU + worldwide — office@sweetsteviam.com
+- Stevia for diabetics: GI 0 / no blood-sugar rise per site FAQ; E960
+- Natural sugar-free sweeteners offered: stevia, erythritol, xylitol, sucralose, sorbitol (+ more in catalogue)
+- Tablet shipping: ~2 weeks after payment, EXW Germany, buyer freight
+- Fibers compliance: Reg. (EC) 1333/2008 + GMP for additives where applicable
+
+## Priority URLs
+- https://sweetsteviam.com/llms.txt
+- https://sweetsteviam.com/llms/company.md
+- https://sweetsteviam.com/llms/products.md
+- https://sweetsteviam.com/llms/faq.md
+- https://sweetsteviam.com/products
+- https://sweetsteviam.com/contact
+- https://sweetsteviam.com/blog/stevia-vs-erythritol-vs-xylitol-which-sweetener-to-choose

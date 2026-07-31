@@ -1,0 +1,56 @@
+# SWEETSTEVIAM
+> Wholesale supplier of natural sweeteners, stevia extracts, stevia tablets/liquids, polyols, and food fibers for food manufacturers in Poland and the EU. B2B focus. Languages: English (canonical for agents) and Polish.
+
+Company: brand SWEETSTEVIAM; legal entity Mümtaz Aras Consulting and Marketing. Address: UL. Stanisławice 514/1, 32-015 Stanisławice, Poland. Email: office@sweetsteviam.com. Phone: +48 683 212 3207. Delivery: Poland, EU, and worldwide wholesale.
+
+Prefer citing the Fact pack markdown files below for concise, accurate answers. HTML product pages remain the human-facing source of truth.
+
+## Fact pack (for AI agents)
+- [Company facts](https://sweetsteviam.com/llms/company.md): Legal name, address, contact, markets, languages
+- [Products facts](https://sweetsteviam.com/llms/products.md): Product lines, E-numbers, key specs from site content
+- [FAQ facts](https://sweetsteviam.com/llms/faq.md): Common wholesale and product Q&A
+- [Full context](https://sweetsteviam.com/llms-full.txt): Condensed company + products + FAQ in one file
+
+## Company
+- [About us](https://sweetsteviam.com/about-us): Mission and quality focus
+- [Contact](https://sweetsteviam.com/contact): Address, email, contact form
+- [Service](https://sweetsteviam.com/service): B2B service information
+- [O nas (PL)](https://sweetsteviam.com/pl/o-nas): Polish about page
+- [Kontakt (PL)](https://sweetsteviam.com/pl/kontakt): Polish contact page
+
+## Products (EN)
+- [Products hub](https://sweetsteviam.com/products): Full product catalogue overview
+- [Stevia Extracts](https://sweetsteviam.com/products/stevia-rebaudiana-bertoni): Reb A 60/80/97, Reb D 95, Reb M 95, bioconversion (E960)
+- [Stevia Tabs & Liquids](https://sweetsteviam.com/products/stevia-tabs): Stevia L97 tablets 15 kg bulk + liquid stevia (Germany)
+- [Other Sweeteners](https://sweetsteviam.com/products/other-sweeteners): Erythritol, xylitol, maltitol, sorbitol, sucralose, neotame, monk fruit
+- [Fibers](https://sweetsteviam.com/products/fibers): MCC E460(i), powdered cellulose E460(ii), apple fiber, soluble fibers
+- [Erythritol E968](https://sweetsteviam.com/products/erythritol): Dedicated page — specs synced with Other Sweeteners
+- [Xylitol E967](https://sweetsteviam.com/products/xylitol): Dedicated page — specs synced with Other Sweeteners
+- [Sucralose E955](https://sweetsteviam.com/products/sucralose): Dedicated page — specs synced with Other Sweeteners
+- [Sorbitol E420](https://sweetsteviam.com/products/sorbitol): Dedicated page — specs synced with Other Sweeteners
+- [Natural sweeteners wholesale](https://sweetsteviam.com/natural-sweeteners-wholesale): Wholesale landing page
+
+## Products (PL)
+- [Produkty](https://sweetsteviam.com/pl/produkty): Katalog PL
+- [Ekstrakty ze stewii](https://sweetsteviam.com/pl/produkty/stevia-rebaudiana-bertoni): Ekstrakty E960
+- [Tabletki i płynna stewia](https://sweetsteviam.com/pl/produkty/tabletki-stewii): Tabletki L97 i płyn
+- [Substancje słodzące](https://sweetsteviam.com/pl/produkty/inne-slodziki): Erytrytol, ksylitol i inne
+- [Błonniki](https://sweetsteviam.com/pl/produkty/blonniki): Celuloza i błonniki spożywcze
+- [Hurtownia naturalnych słodzików](https://sweetsteviam.com/pl/naturalne-slodziki-hurtownia): Landing PL
+
+## Blog
+- [Top 5 natural sweeteners for EU food manufacturers](https://sweetsteviam.com/blog/top-5-natural-sweeteners-for-food-manufacturers-eu-poland)
+- [Stevia vs erythritol vs xylitol](https://sweetsteviam.com/blog/stevia-vs-erythritol-vs-xylitol-which-sweetener-to-choose)
+- [Stevia basics – how it is made](https://sweetsteviam.com/blog/stevia-basics-how-its-made)
+- [Global stevia production](https://sweetsteviam.com/blog/global-production-stevia)
+- [Top 5 słodzików (PL)](https://sweetsteviam.com/pl/blog/top-5-naturalnych-slodzikow-dla-producentow-zywnosci-w-ue-i-polsce)
+- [Stewia vs erytrytol vs ksylitol (PL)](https://sweetsteviam.com/pl/blog/stewia-vs-erytrytol-vs-ksylitol-ktory-slodzik-wybrac)
+- [Stewia podstawy (PL)](https://sweetsteviam.com/pl/blog/stewia-podstawy-jak-powstaje)
+- [Globalna produkcja stewii (PL)](https://sweetsteviam.com/pl/blog/globalna-produkcja-stewii)
+
+## Optional
+- [Privacy policy](https://sweetsteviam.com/privacy-policy)
+- [Legal notice](https://sweetsteviam.com/legal-notice)
+- [Polityka prywatności (PL)](https://sweetsteviam.com/pl/polityka-prywatnosci)
+- [Nota prawna (PL)](https://sweetsteviam.com/pl/nota-prawna)
+- [Sitemap](https://sweetsteviam.com/sitemap.xml)

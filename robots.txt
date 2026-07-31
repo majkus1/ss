@@ -1,0 +1,29 @@
+User-agent: *
+Allow: /
+Disallow: /wyslij.php
+
+User-agent: GPTBot
+Allow: /
+Disallow: /wyslij.php
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /wyslij.php
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /wyslij.php
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /wyslij.php
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /wyslij.php
+
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /wyslij.php
+
+Sitemap: https://sweetsteviam.com/sitemap.xml
